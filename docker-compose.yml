@@ -1,0 +1,13 @@
+services:
+  rag-api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATA_DIR: /app/data/docs
+    volumes:
+      - ./data/docs:/app/data/docs:ro
+    restart: unless-stopped

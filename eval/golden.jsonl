@@ -1,0 +1,20 @@
+{"question": "How quickly must the on-call engineer acknowledge a SEV1 page?", "relevant_docs": ["incident_response"], "expected_keywords": ["5 minutes"]}
+{"question": "When must a postmortem be published?", "relevant_docs": ["incident_response"], "expected_keywords": ["5 business days"]}
+{"question": "Who can declare an incident resolved?", "relevant_docs": ["incident_response"], "expected_keywords": ["Incident Commander"]}
+{"question": "What is the hotel limit in high-cost cities?", "relevant_docs": ["expense_policy"], "expected_keywords": ["350"]}
+{"question": "When is business class allowed for flights?", "relevant_docs": ["expense_policy"], "expected_keywords": ["8 hours"]}
+{"question": "What is the daily meal allowance during travel?", "relevant_docs": ["expense_policy"], "expected_keywords": ["75"]}
+{"question": "How much is the home office stipend?", "relevant_docs": ["remote_work"], "expected_keywords": ["500"]}
+{"question": "How many days per year can employees work from another country?", "relevant_docs": ["remote_work"], "expected_keywords": ["30 days"]}
+{"question": "What are the core collaboration hours?", "relevant_docs": ["remote_work"], "expected_keywords": ["10 AM", "3 PM"]}
+{"question": "How long are audit logs retained?", "relevant_docs": ["data_retention"], "expected_keywords": ["7 years"]}
+{"question": "Which encryption is required for personal data at rest?", "relevant_docs": ["data_retention"], "expected_keywords": ["AES-256"]}
+{"question": "How long do we have to complete customer data deletion requests?", "relevant_docs": ["data_retention"], "expected_keywords": ["30 days"]}
+{"question": "What PSI threshold triggers a drift alert?", "relevant_docs": ["ml_model_governance"], "expected_keywords": ["0.2"]}
+{"question": "How often must production models be retrained?", "relevant_docs": ["ml_model_governance"], "expected_keywords": ["6 months"]}
+{"question": "What must LLM applications log?", "relevant_docs": ["ml_model_governance"], "expected_keywords": ["prompts", "token usage"]}
+{"question": "What is the minimum password length?", "relevant_docs": ["it_security"], "expected_keywords": ["14 characters"]}
+{"question": "When do just-in-time production access requests expire?", "relevant_docs": ["it_security"], "expected_keywords": ["8 hours"]}
+{"question": "How soon must a lost laptop be reported?", "relevant_docs": ["it_security"], "expected_keywords": ["24 hours"]}
+{"question": "What is the capital of Australia?", "relevant_docs": [], "expected_keywords": []}
+{"question": "Who won the football world cup in 1998?", "relevant_docs": [], "expected_keywords": []}
